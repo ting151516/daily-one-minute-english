@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FFF8F1">
+  <meta name="description" content="Daily One-minute English：每天 1 分鐘的 B2–C1 英文口說練習，結合生活、商務、行銷與領導主題，搭配常見進階文法錯誤解說與語音評分。">
+  <title>Daily One-minute English · 每天 1 分鐘</title>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%B1%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&family=Nunito:wght@600;700;800&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <a class="logo" href="#today" aria-label="Daily One-minute English 首頁">
+        <span class="logo-mark">1′</span>
+        <span class="logo-text">
+          <b>Daily One-minute</b>
+          <span>ENGLISH</span>
+        </span>
+      </a>
+
+      <div class="side-note">まいにち、1ぷん。</div>
+
+      <nav class="nav" aria-label="主要導覽">
+        <a href="#today" data-nav="today"><span class="ico">🌤</span>今天<em>Today</em></a>
+        <a href="#path" data-nav="path"><span class="ico">🗺</span>學習地圖<em>Path</em></a>
+        <a href="#plan" data-nav="plan"><span class="ico">🗓</span>14 天計畫<em>Plan</em></a>
+        <a href="#grammar" data-nav="grammar"><span class="ico">🩹</span>文法急救室<em>Clinic</em></a>
+        <a href="#voice" data-nav="voice"><span class="ico">🎙</span>語音實驗室<em>Voice</em></a>
+        <a href="#progress" data-nav="progress"><span class="ico">🌱</span>我的進度<em>Growth</em></a>
+      </nav>
+
+      <div class="side-mascot" aria-hidden="true">
+        <span class="mini-bubble">1 min!</span>
+        <div id="sideMascotArt"></div>
+        <p>每天一小口，<br>把英文變成習慣。</p>
+      </div>
+
+      <div class="side-foot" id="sideFoot">連續 <b>0</b> 天 · <b>0</b> XP</div>
+    </aside>
+
+    <main class="main">
+      <div class="main-inner">
+        <header class="topbar">
+          <div class="top-date" id="topDate">
+            <span class="d">今天</span>
+            <span class="s">Daily One-minute English</span>
+          </div>
+          <div class="top-actions">
+            <button class="chip" id="soundToggle" aria-pressed="true">🔊 語音開啟</button>
+            <div class="chip streak">🔥 <b id="topStreak">0</b> 天</div>
+            <div class="avatar" aria-hidden="true">M</div>
+          </div>
+        </header>
+
+        <div id="view"></div>
+
+        <footer class="footer">
+          <span><b>Daily One-minute English</b> · 每天 1 分鐘，累積開口的力量。</span>
+          <span>語音辨識建議使用 Chrome / Edge · 學習紀錄只留在本機</span>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div style="position:fixed;inset:0;background:#FFF8F1;display:grid;place-items:center;padding:24px;text-align:center;font-family:sans-serif;z-index:999">
+      <p>這個網站需要 JavaScript 才能使用語音與進度功能，請開啟後重新整理。</p>
+    </div>
+  </noscript>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
