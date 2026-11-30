@@ -1,5 +1,7 @@
 # Daily One-minute English · 每天 1 分鐘
 
+**線上版：https://ting151516.github.io/daily-one-minute-english/**
+
 一個日系手感、可愛好上手的英文口說小站。每天只要 1 分鐘：聽一句、唸一句、完成一個小任務，14 天建立開口習慣。
 
 ## 特色
